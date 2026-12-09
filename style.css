@@ -50,4 +50,7 @@ Header {
     border-radius: 12px;
     margin-bottom: 16px;
     padding: 10px;
-    background-color: #F5EECD;}
+    background-color: #F5EECD;
+    box-sizing: border-box;}
+@media (max-width:600px) 
+    
