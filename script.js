@@ -18,3 +18,23 @@ buttons.forEach(function (button) {
             }cart.textContent = `Корзина: ${count} шт. (${total.toLocaleString()}₽)`
         });
 });
+const modal = document.querySelector(`#order-modal`); 
+const closeBtn =document.querySelector( `#close-modal`); 
+const modalSummary = document.querySelector(`#modal-summary`);
+const orderForm = document.querySelector(`#order-form`);
+cart.style.cursor = `pointer`;
+cart.addEventListener(`click`, () => {
+    if(count>0) { modalSummary.textContent = `К оплате: ${total.toLocaleString()} ₽ (${count}шт.) `
+    modal.style.display = `flex`;
+}
+});   
+closeBtn.addEventListener(`click`, () =>{ 
+    modal.style.display= `none`;
+});
+orderForm.addEventListener(`submit`, (e) => {
+    e.preventDefault();
+    alert(`Спасибо! Заказ принят.`);
+    modal.style.display = `none`;
+    location.reload();
+
+});
