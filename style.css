@@ -73,10 +73,11 @@ Header {
 .modal-content input{
     width: 100%;
     padding: 12px;
-    margin: 8px 016px;
+    margin: 0 15px 0 0;
     border: 1px solid #654D3E;
     border-radius: 8px;
     box-sizing: border-box;
+    margin-left: 0;
 }
 .close{
     position: absolute;
@@ -132,7 +133,12 @@ Header {
     transition: all 0.2s ease;
     width: 100%;
     padding: 14px;
-    margin-top: 4px;
+    margin-top: 12px;
     box-sizing: border-box;
     position: static;
+}
+#order-form {
+    margin: 0;
+    padding: 0;
+    width: 100%;
 }
