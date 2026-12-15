@@ -75,8 +75,10 @@ Header {
     padding: 12px;
     margin: 8px 016px;
     border: 1px solid #654D3E;
-    border-radius: 8px;}
-.close-btn{
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.modal-content button{
     position: absolute;
     top: 14px;
     right: 18px;
