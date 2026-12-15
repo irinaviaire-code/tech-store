@@ -73,7 +73,7 @@ Header {
 #order-form input{
     width: 100%;
     padding: 12px;
-    margin: 0 16px 0 0 !important;
+    margin: 0 0 16px  0 !important;
     border: 1px solid #654D3E;
     border-radius: 8px;
     box-sizing: border-box;
@@ -82,7 +82,7 @@ Header {
     display: block;
 
 }
-.close{
+.close-btn{
     position: absolute;
     top: 14px;
     right: 18px;
