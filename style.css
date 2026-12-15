@@ -81,4 +81,27 @@ Header {
     right: 18px;
     font-size: 24px;
     cursor: pointer;}
+@media (max-width: 600px){
+    .shop{
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 16px; 
+        gap: 20px; 
+    }
+    .product{
+        width: 100%;
+        max-width: 340px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+#cart {
+    cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background-color: rgba(245, 238, 205, 0.15);
     
+}   
