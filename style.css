@@ -78,7 +78,7 @@ Header {
     border-radius: 8px;
     box-sizing: border-box;
 }
-.modal-content button{
+.close{
     position: absolute;
     top: 14px;
     right: 18px;
@@ -121,4 +121,18 @@ Header {
         max-width: 340px;
         margin: 0 auto 20px auto;
     }
+}
+.modal-content button {
+    background-color: #654D3E;
+    color: #F5EECD;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+    padding: 14px;
+    margin-top: 4px;
+    box-sizing: border-box;
+    position: static;
 }
