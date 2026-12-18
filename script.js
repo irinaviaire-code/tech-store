@@ -43,3 +43,26 @@ window.addEventListener(`click`, (e) => {
         modal.style.display = `none`;
     }
 });
+const searchInput = document.getElementById('search-input');
+const filterButtons = document.querySelectorAll('.filter-btn');
+const products = document.querySelectorAll('.product');
+let currentCategory = 'all';
+function applyFilters() {
+    const query = searchInput.value.trim().toLowerCase();
+    products.forEach(product => {
+        const title = product.querySelector('h2').textContent.toLowerCase();
+        const category = product.dataset.category;
+        const matchesSearch = title.includes(query);
+        const matchesCategory = currentCategory === 'all' || category === currentCategory;
+        product.style.display = matchesSearch && matchesCategory ? 'block' : 'none';
+    });
+}
+filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+        currentCategory = button.dataset.category;
+        applyFilters();
+    });
+});
+searchInput.addEventListener('input', applyFilters);

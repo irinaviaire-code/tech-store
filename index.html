@@ -9,32 +9,88 @@
 <body>
   <header>
     <h1>Tech Store</h1>
+    <nav class="nav">
+      <a href="#about">О нас</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
     <p id="cart">Корзина: 0</p>
   </header>
   <main>
+    <section class = "controls" id="catalog"> 
+      <input type ="text" id="search" placeholder="Поиск по названию товара...">
+      <div class="filters"> 
+        <button class = "filter-btn active" data-category="all">Все</button>
+        <button class = "filter-btn" data-category="phones">Телефоны</button>
+        <button class = "filter-btn" data-category="laptops">Ноутбуки</button>
+        <button class = "filter-btn" data-category="accessories">Аксессуары</button>
+      </div>
     <section class="hero"> 
       <h1>Техника будущего уже здесь</h1> 
       <p>Оригинальные гаджеты с доставкой за 2 часа и гарантией 1 год</p></section> 
     <section class="shop">
-      <div class="product" data-id="1">
+      <div class="product" data-id="1" data-category="phones">
         <img src="https://avatars.mds.yandex.net/i?id=dc0ec480c9512b2c1d49354df5a55c8b4e65694e-5865914-images-thumbs&n=13">
         <h2>iPhone 17 Pro</h2>
         <p>Цена: 119 000 ₽</p>
         <button class="add-to-cart" data-price="119000">Добавить в корзину</button>
       </div>
-      <div class="product" data-id="2">
+      <div class="product" data-id="2" data-category="laptops">
         <img src="https://avatars.mds.yandex.net/i?id=fb2b669f00cf2844d5ee795556227c63c30bea18-5869193-images-thumbs&n=13">
         <h2>MacBook Air М4</h2>
         <p>Цена: 129 000 ₽</p>
         <button class="add-to-cart" data-price="129000">Добавить в корзину</button>
       </div>
-      <div class="product" data-id="3">
+      <div class="product" data-id="3" data-category="accessories">
         <img src="https://avatars.mds.yandex.net/i?id=a3e7e9a89f442a604f5f3131d8f563a7dbf52eca-3828188-images-thumbs&n=13">
         <h2>AirPods Pro 3</h2>
         <p>Цена: 29 000 ₽</p>
         <button class="add-to-cart" data-price="29000">Добавить в корзину</button>
       </div>
+      <div class="product" data-id="4" data-category="phones">
+        <img src="https://avatars.mds.yandex.net/i?id=3f8e7c1d9b6f5e2a1c3e5f8b9d7c6e5f4a3b2c1d-5865914-images-thumbs&n=13">
+        <h2>Samsung Galaxy S24</h2>
+        <p>Цена: 99 000 ₽</p>
+        <button class="add-to-cart" data-price="99000">Добавить в корзину</button>
+      </div>
+      <div class="product" data-id="5" data-category="laptops">
+        <img src="https://avatars.mds.yandex.net/i?id=1a2b3c4d5e6f7g8h9i0j-5869193-images-thumbs&n=13">
+        <h2>Dell XPS 13</h2>
+        <p>Цена: 89 000 ₽</p>
+        <button class="add-to-cart" data-price="89000">Добавить в корзину</button>
+      </div>
+      <div class="product" data-id="6" data-category="accessories">
+        <img src="https://avatars.mds.yandex.net/i?id=4e5f6g7h8i9j0k1l2m3n-3828188-images-thumbs&n=13">
+        <h2>Apple Watch Series 9</h2>
+        <p>Цена: 39 000 ₽</p>
+        <button class="add-to-cart" data-price="39000">Добавить в корзину</button>
+      </div>
     </section>
+    <section class="about" id="about">
+      <h2>О нас</h2>
+      <p>Мы предлагаем широкий ассортимент оригинальной техники с доставкой за 2 часа и гарантией 1 год. Наши товары проходят строгий контроль качества, чтобы вы могли наслаждаться ими без забот.</p> 
+      <div class="starts">
+        <div class="start-item">
+          <strong>5000+</strong>
+          <span>довольных клиентов</span>
+        </div>
+        <div class="start-item">
+          <strong>2 часа</strong>
+          <span>Среднее время доставки</span>
+        </div>
+        <div class="start-item">
+          <strong>1 год</strong>
+          <span>Гарантия на всю технику</span>
+        </div>
+      </div>
+    </section>
+    <footer class="info-section" id="contacts">
+      <h2>Контакты</h2>
+      <p>Email: info@techstore.ru</p>
+      <p>Телефон: +7 (495) 123-45-67</p>
+      <p>Адрес: г. Москва, ул. Тверская, д. 1</p>
+      <p>Telegram: <a href="https://t.me" target="_blank">@techstore_demo</a></p>
+    </footer>
   </main>
    <div class=" modal" id="order-modal">
   <diw class="modal-content">
