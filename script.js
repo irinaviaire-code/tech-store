@@ -59,9 +59,9 @@ function applyFilters() {
 }
 filterButtons.forEach(button => {
     button.addEventListener('click', () => {
+        currentCategory = button.dataset.category;
         filterButtons.forEach(btn => btn.classList.remove('active'));
         button.classList.add('active');
-        currentCategory = button.dataset.category;
         applyFilters();
     });
 });
