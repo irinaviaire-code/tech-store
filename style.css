@@ -235,3 +235,12 @@ html {
 .start-item strong {
     font-size: 26px;
 }
+.product-link,
+.product-link:visited,
+.product-link:hover,
+.product-link:active {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+}
